@@ -1,13 +1,81 @@
-        DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE 
-                    Version 2, December 2004 
+cpuY License
+Version 1.0
+Copyright (c) 2026 cpuY team
 
- Copyright (C) 2004 Sam Hocevar <sam@hocevar.net> 
+1. Scope
 
- Everyone is permitted to copy and distribute verbatim or modified 
- copies of this license document, and changing it is allowed as long 
- as the name is changed. 
+"Covered Code" means the software that cpuY team expressly makes available
+under this License, including copies and modified forms of that software.
+"Covered Application" means an application that incorporates Covered Code,
+including as an integrated component.
 
-            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE 
-   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION 
+2. Permission
 
-  0. You just DO WHAT THE FUCK YOU WANT TO.
+cpuY team grants you a worldwide, non-exclusive, royalty-free copyright
+license to use, copy, study, and modify the Covered Code for the duration
+of its copyright. You may share the Covered Code and distribute Covered
+Applications in source or compiled form, provided you meet the conditions
+below.
+
+3. Attribution
+
+When you distribute Covered Code or a Covered Application, include a copy
+of this License and keep the existing copyright and attribution notices.
+Credit cpuY team in the project's README, credits, or equivalent
+documentation with the words "Based on cpuY by cpuY team" and a link to the
+original cpuY repository. A distributed app with a user interface must also
+make that credit accessible in its About, Credits, or Licenses screen.
+Present the credit as attribution and identify your own releases as
+independently published.
+
+4. Source code
+
+For each version of a Covered Application that you distribute, make its
+complete corresponding source code publicly available at no charge under
+this License, including your changes and the code you added to the app.
+Provide a source link from the distribution page or in a notice included
+with the app. Keep the matching source available for as long as you
+distribute that version.
+
+Corresponding source means the preferred form for modifying the
+application, together with the build scripts, configuration, and
+instructions needed to build a working copy. Recipients may supply their
+own signing keys and other private credentials. Standard operating-system
+components and build tools may be obtained separately. Third-party
+components retain their own licenses. For third-party software bundled
+into the application, include its corresponding source or link to the
+public source for the exact versions used. Preserve all required
+third-party notices and comply with the applicable third-party terms.
+
+Distribute the Covered Code and any changes under this License. Pass on
+the permissions granted here without imposing additional terms that
+restrict recipients from exercising them.
+
+5. Free distribution
+
+Give recipients access to each Covered Application and all its features at
+no charge. This condition includes fees charged through an app store,
+in-app purchases, required subscriptions, and required purchase of a
+bundle or service. Optional donations are permitted when they provide no
+additional access or features. Distribute copies of the Covered Code
+itself at no charge.
+
+6. Rights reserved by cpuY team
+
+cpuY team reserves the right to publish its own versions, including paid
+and closed-source editions, for code it owns or has the necessary rights
+to distribute on those terms. Permissions granted for earlier releases
+continue under the terms on which those releases were made available.
+Rights under applicable law and separate third-party licenses also
+continue to apply.
+
+7. Termination and warranty
+
+Your permissions under this License end if you fail to comply with its
+conditions. Recipients who received copies from you retain their
+permissions while they comply with this License.
+
+To the extent permitted by applicable law, the software is provided as is,
+without warranty. The copyright holders disclaim liability for damages
+arising from the use or distribution of the software to the extent
+permitted by applicable law.
