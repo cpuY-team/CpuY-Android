@@ -1,6 +1,6 @@
 # cpuY for Android
 
-cpuY displays hardware and software information about your Android device, inspired by [cpuY for macOS](https://github.com/cpuY-team/CpuY-MacOS).
+cpuY displays hardware and software information about your Android device, inspired by cpuY iOS (as the design is the same).
 
 ## Features
 
