@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The cpuY mark, inset so it stays inside the adaptive-icon safe zone under a circular mask. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/app_logo"
+    android:insetBottom="14%"
+    android:insetLeft="14%"
+    android:insetRight="14%"
+    android:insetTop="14%" />

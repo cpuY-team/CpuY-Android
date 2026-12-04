@@ -1,0 +1,652 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Commun -->
+    <string name="common_unknown">Inconnu</string>
+    <string name="common_unavailable">Indisponible</string>
+    <string name="common_on">Activé</string>
+    <string name="common_off">Désactivé</string>
+    <string name="common_yes">Oui</string>
+    <string name="common_no">Non</string>
+    <string name="common_enabled">Activé</string>
+    <string name="common_disabled">Désactivé</string>
+    <string name="common_none">Aucune</string>
+    <string name="common_reading">Lecture…</string>
+    <string name="common_checking">Vérification…</string>
+    <string name="common_supported">Pris en charge</string>
+    <string name="common_not_supported">Non pris en charge</string>
+    <string name="common_back">Retour</string>
+    <string name="common_copied">« %1$s » copié</string>
+
+    <!-- Unités et formats -->
+    <string name="unit_gb">%1$s Go</string>
+    <string name="unit_mb">%1$s Mo</string>
+    <string name="unit_inches">%1$s po</string>
+    <string name="unit_ppi">%1$d ppp</string>
+    <string name="unit_dpi">%1$d ppp</string>
+    <string name="unit_px">%1$d px</string>
+    <string name="unit_mah">%1$d mAh</string>
+    <string name="unit_mbps">%1$s Mb/s</string>
+    <string name="unit_kbps">%1$d kb/s</string>
+    <string name="duration_dhm">%1$d j %2$d h %3$d min</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_m">%1$d min</string>
+
+    <!-- Onglets -->
+    <string name="tab_info">Infos</string>
+    <string name="tab_battery">Batterie</string>
+    <string name="tab_storage">Stockage</string>
+    <string name="tab_performance">Perf</string>
+    <string name="tab_more">Plus</string>
+
+    <!-- Titres de sections -->
+    <string name="section_device">Appareil</string>
+    <string name="section_hardware">Matériel</string>
+    <string name="section_system">Système</string>
+    <string name="section_cameras">Caméras</string>
+    <string name="section_battery">Batterie</string>
+    <string name="section_cell">Cellule</string>
+    <string name="section_power">Alimentation</string>
+    <string name="section_chip">Puce</string>
+    <string name="section_cores">Cœurs</string>
+    <string name="section_gpu">GPU</string>
+    <string name="section_memory">Mémoire</string>
+    <string name="section_connection">Connexion</string>
+    <string name="section_details">Détails</string>
+    <string name="section_addresses">Adresses</string>
+    <string name="section_panel">Dalle</string>
+    <string name="section_refresh">Rafraîchissement</string>
+    <string name="section_brightness">Luminosité</string>
+    <string name="section_hdr">HDR</string>
+    <string name="section_lock">Verrouillage</string>
+    <string name="section_platform">Plateforme</string>
+    <string name="section_root">Root</string>
+    <string name="section_developer">Développeur</string>
+    <string name="section_environment">Environnement</string>
+    <string name="section_all_sensors">Tous les capteurs</string>
+    <string name="section_vision">Vision</string>
+    <string name="section_interaction">Interaction</string>
+    <string name="section_appearance">Apparence</string>
+    <string name="section_general">Général</string>
+    <string name="section_cpu">CPU</string>
+    <string name="section_graphics">Graphismes</string>
+    <string name="section_identifiers">Identifiants</string>
+    <string name="section_conditions">Conditions</string>
+    <string name="section_summary">Résumé</string>
+
+    <!-- Infos -->
+    <string name="info_title">Infos</string>
+    <string name="info_name">Nom</string>
+    <string name="info_model">Modèle</string>
+    <string name="info_manufacturer">Fabricant</string>
+    <string name="info_android_version">Version d\'Android</string>
+    <string name="info_security_patch">Correctif de sécurité</string>
+    <string name="info_build_number">Numéro de build</string>
+    <string name="info_unknown_soc_footer">Android désigne le SoC par une référence de composant. « %1$s » ne figure pas encore au catalogue de puces de cpuY : le code brut est donc affiché tel quel plutôt que deviné.</string>
+    <string name="info_chip">Puce</string>
+    <string name="info_chip_vendor">Fondeur</string>
+    <string name="info_soc_model">Modèle de SoC</string>
+    <string name="info_cpu_cores">Cœurs CPU</string>
+    <string name="info_gpu">GPU</string>
+    <string name="info_total_ram">RAM totale</string>
+    <string name="info_total_storage">Stockage total</string>
+    <string name="info_architecture">Architecture</string>
+    <string name="info_region">Région</string>
+    <string name="info_language">Langue</string>
+    <string name="info_uptime">Temps d\'activité</string>
+    <string name="info_kernel">Noyau</string>
+    <string name="info_share_report">Partager le rapport</string>
+    <string name="camera_front">Caméra avant</string>
+    <string name="camera_wide">Grand angle</string>
+    <string name="camera_ultra_wide">Ultra grand angle</string>
+    <string name="camera_telephoto">Téléobjectif</string>
+    <string name="camera_generic">Caméra</string>
+    <string name="camera_label_mp">%1$s (%2$d MP)</string>
+    <string name="camera_mp">%1$s MP</string>
+    <string name="facing_back">Arrière</string>
+    <string name="facing_front">Avant</string>
+    <string name="facing_external">Externe</string>
+    <string name="facing_unspecified">Non spécifiée</string>
+
+    <!-- Batterie -->
+    <string name="battery_title">Batterie</string>
+    <string name="battery_level">Niveau</string>
+    <string name="battery_status">État</string>
+    <string name="battery_power_source">Alimentation</string>
+    <string name="battery_health">Santé</string>
+    <string name="battery_cell_footer">La température et la tension proviennent directement du contrôleur de batterie. Au-delà d\'environ 40 °C de façon durable, le téléphone travaille dur.</string>
+    <string name="battery_temperature">Température</string>
+    <string name="battery_voltage">Tension</string>
+    <string name="battery_technology">Technologie</string>
+    <string name="battery_charge_counter">Compteur de charge</string>
+    <string name="battery_current_now">Courant instantané</string>
+    <string name="battery_cycle_count">Nombre de cycles</string>
+    <string name="battery_saver">Économiseur</string>
+
+    <string name="charging_state_charging">En charge</string>
+    <string name="charging_state_full">Pleine</string>
+    <string name="charging_state_discharging">En décharge</string>
+    <string name="charging_state_not_charging">Pas en charge</string>
+    <string name="charging_state_unknown">Inconnu</string>
+
+    <string name="plug_ac">Secteur</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_wireless">Sans fil</string>
+    <string name="plug_dock">Station d\'accueil</string>
+    <string name="plug_none">Débranchée</string>
+    <string name="plug_unknown">Inconnue</string>
+
+    <string name="health_good">Bonne</string>
+    <string name="health_overheat">Surchauffe</string>
+    <string name="health_dead">Hors service</string>
+    <string name="health_over_voltage">Surtension</string>
+    <string name="health_failure">Défaillance</string>
+    <string name="health_cold">Froide</string>
+    <string name="health_unknown">Inconnue</string>
+
+    <string name="thermal_nominal">Normal</string>
+    <string name="thermal_light">Léger</string>
+    <string name="thermal_moderate">Modéré</string>
+    <string name="thermal_severe">Sévère</string>
+    <string name="thermal_critical">Critique</string>
+    <string name="thermal_emergency">Urgence</string>
+    <string name="thermal_shutdown">Extinction imminente</string>
+    <string name="thermal_unavailable">Indisponible</string>
+
+    <!-- Stockage -->
+    <string name="storage_title">Stockage</string>
+    <string name="storage_internal">Stockage interne</string>
+    <string name="storage_percent_used">%1$d %% utilisés</string>
+    <string name="section_data_partition">Partition de données</string>
+    <string name="storage_data_footer">Android réserve une partie de la mémoire flash à l\'image système et à la récupération : le total affiché ici est donc inférieur à la capacité annoncée sur la boîte.</string>
+    <string name="storage_used">Utilisé</string>
+    <string name="storage_free">Libre</string>
+    <string name="storage_total">Total</string>
+    <string name="section_shared_storage">Stockage partagé</string>
+    <string name="section_system_partition">Partition système</string>
+
+    <!-- Performances -->
+    <string name="performance_title">Performances</string>
+    <string name="perf_cluster">Cluster %1$d</string>
+    <string name="perf_cluster_value">%1$d× à %2$s</string>
+    <string name="perf_system_footer">L\'état thermique reflète la charge imposée à la puce : il peut grimper sous une sollicitation prolongée alors même que les performances semblent encore bonnes.</string>
+    <string name="perf_thermal_state">État thermique</string>
+    <string name="perf_cores_footer">Cet appareil n\'expose pas les fréquences en temps réel aux applications — les versions récentes d\'Android restreignent les fichiers cpufreq — seules les fréquences maximales sont donc affichées.</string>
+    <string name="perf_cpu_index">CPU %1$d</string>
+    <string name="perf_cpu_index_part">CPU %1$d · %2$s</string>
+    <string name="perf_core_live">%1$s / %2$s</string>
+    <string name="perf_core_max">max %1$s</string>
+    <string name="gpu_renderer">Moteur de rendu</string>
+    <string name="gpu_vendor">Fournisseur</string>
+    <string name="gpu_opengl">OpenGL ES</string>
+    <string name="gpu_vulkan">Vulkan</string>
+    <string name="gpu_vulkan_supported">Pris en charge (%1$s)</string>
+    <string name="gpu_max_texture">Texture max</string>
+    <string name="gpu_extensions">Extensions</string>
+    <string name="mem_of_total">sur %1$s</string>
+    <string name="mem_used">RAM utilisée</string>
+    <string name="mem_free">RAM libre</string>
+    <string name="mem_total">RAM totale</string>
+    <string name="mem_low">Mémoire faible</string>
+    <string name="mem_swap">Swap / ZRAM</string>
+    <string name="mem_of">%1$s sur %2$s</string>
+
+    <!-- Plus -->
+    <string name="more_title">Plus</string>
+    <string name="more_network">Réseau</string>
+    <string name="more_display">Écran</string>
+    <string name="more_security">Sécurité</string>
+    <string name="more_sensors">Capteurs</string>
+    <string name="more_accessibility">Accessibilité</string>
+    <string name="more_history">Historique</string>
+    <string name="more_history_subtitle">Batterie, chaleur et mémoire dans le temps</string>
+    <string name="more_status_notification">Notification d\'état</string>
+    <string name="more_status_subtitle">L\'activité en direct, façon Android</string>
+    <string name="more_encyclopedia">Encyclopédie du matériel</string>
+    <string name="more_encyclopedia_subtitle">Parcourez les puces, la vôtre en évidence</string>
+    <string name="more_language">Langue de l\'application</string>
+    <string name="more_language_subtitle">Français, anglais, ou suivre le système</string>
+    <string name="more_about">À propos de cpuY</string>
+
+    <!-- Réseau -->
+    <string name="network_title">Réseau</string>
+    <string name="net_status">État</string>
+    <string name="net_connected">Connecté</string>
+    <string name="net_no_connection">Aucune connexion</string>
+    <string name="net_type">Type de connexion</string>
+    <string name="net_verified">Accès Internet vérifié</string>
+    <string name="net_details_footer">Les débits indiqués sont ceux que le modem annonce pour la connexion en cours, et non le résultat d\'un test de débit réel.</string>
+    <string name="net_metered">Connexion facturée</string>
+    <string name="net_vpn">VPN</string>
+    <string name="net_active">Actif</string>
+    <string name="net_roaming">Itinérance</string>
+    <string name="net_downstream">Descendant</string>
+    <string name="net_upstream">Montant</string>
+    <string name="net_ipv4">IPv4</string>
+    <string name="net_ipv6">IPv6</string>
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_cellular">Cellulaire</string>
+    <string name="transport_ethernet">Ethernet</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_vpn">VPN</string>
+    <string name="transport_other">Autre</string>
+    <string name="transport_none">Aucune connexion</string>
+
+    <!-- Écran -->
+    <string name="display_title">Écran</string>
+    <string name="disp_resolution">Résolution</string>
+    <string name="disp_pixel_density">Densité de pixels</string>
+    <string name="disp_density_bucket">Catégorie densité</string>
+    <string name="disp_density_value">%1$d ppp · %2$s</string>
+    <string name="disp_diagonal">Diagonale</string>
+    <string name="disp_refresh_footer">La fréquence actuelle est celle à laquelle la dalle tourne à cet instant : sur un écran à taux variable, elle chute dès que l\'image est fixe.</string>
+    <string name="disp_current_rate">Fréquence actuelle</string>
+    <string name="disp_supported_rates">Prises en charge</string>
+    <string name="disp_level">Niveau</string>
+    <string name="disp_adaptive">Luminosité adaptative</string>
+    <string name="disp_hdr_none_footer">Cette dalle n\'annonce aucun format HDR.</string>
+    <string name="disp_hdr_support">Prise en charge HDR</string>
+    <string name="disp_hdr_type">Type %1$d</string>
+
+    <!-- Sécurité -->
+    <string name="security_title">Sécurité</string>
+    <string name="sec_biometrics">Biométrie</string>
+    <string name="sec_screen_lock">Écran verrouillé</string>
+    <string name="sec_encryption">Chiffrement du stockage</string>
+    <string name="sec_verified_boot">Démarrage vérifié</string>
+    <string name="sec_bootloader">Bootloader</string>
+    <string name="sec_locked">Verrouillé</string>
+    <string name="sec_unlocked">Déverrouillé</string>
+    <string name="sec_selinux">SELinux</string>
+    <string name="sec_root_footer">La détection du root est une heuristique au mieux : chemins su connus, gestionnaires de root et /system accessible en écriture. Elle peut passer à côté d\'un root bien dissimulé et, rarement, se déclencher à tort sur une ROM personnalisée.</string>
+    <string name="sec_root_status">État du root</string>
+    <string name="sec_root_detected">Signaux détectés</string>
+    <string name="sec_root_not_detected">Non détecté</string>
+    <string name="sec_signal">Signal</string>
+    <string name="sec_developer_options">Options développeur</string>
+    <string name="sec_usb_debugging">Débogage USB</string>
+    <string name="biometric_fingerprint">Empreinte digitale</string>
+    <string name="biometric_face">Visage</string>
+    <string name="biometric_iris">Iris</string>
+    <string name="encryption_unsupported">Non pris en charge</string>
+    <string name="encryption_inactive">Inactif</string>
+    <string name="encryption_active">Actif</string>
+    <string name="encryption_active_default_key">Actif (clé par défaut)</string>
+    <string name="encryption_active_per_user">Actif (par fichier)</string>
+    <string name="selinux_enforcing">Enforcing</string>
+    <string name="selinux_permissive">Permissive</string>
+    <string name="boot_state_green">Vert</string>
+    <string name="boot_state_yellow">Jaune</string>
+    <string name="boot_state_orange">Orange</string>
+    <string name="boot_state_red">Rouge</string>
+    <string name="root_signal_test_keys">Build signée avec des test-keys</string>
+    <string name="root_signal_found">Présent : %1$s</string>
+    <string name="root_signal_manager">Gestionnaire de root présent : %1$s</string>
+    <string name="root_signal_system_writable">/system est accessible en écriture</string>
+
+    <!-- Capteurs -->
+    <string name="sensors_title">Capteurs</string>
+    <string name="sensors_footer">Relevés en direct, dix fois par seconde. Android exprime l\'accélération en m/s² gravité comprise : un téléphone posé à plat indique donc environ 9,8 sur Z.</string>
+    <string name="sensors_unavailable">Indisponible sur cet appareil</string>
+    <string name="sensor_ambient_light_row">Lumière ambiante</string>
+    <string name="sensor_proximity_row">Proximité</string>
+    <string name="sensor_barometer_row">Baromètre</string>
+    <string name="sensor_accelerometer">Accéléromètre</string>
+    <string name="sensor_magnetometer">Magnétomètre</string>
+    <string name="sensor_gyroscope">Gyroscope</string>
+    <string name="sensor_light">Lumière ambiante</string>
+    <string name="sensor_pressure">Baromètre</string>
+    <string name="sensor_proximity">Proximité</string>
+    <string name="sensor_gravity">Gravité</string>
+    <string name="sensor_linear_acceleration">Accélération linéaire</string>
+    <string name="sensor_rotation_vector">Vecteur de rotation</string>
+    <string name="sensor_humidity">Humidité</string>
+    <string name="sensor_ambient_temperature">Température ambiante</string>
+    <string name="sensor_game_rotation_vector">Vecteur de rotation (jeu)</string>
+    <string name="sensor_step_counter">Compteur de pas</string>
+    <string name="sensor_step_detector">Détecteur de pas</string>
+    <string name="sensor_significant_motion">Mouvement significatif</string>
+    <string name="sensor_heart_rate">Fréquence cardiaque</string>
+    <string name="sensor_geomagnetic_rotation">Rotation géomagnétique</string>
+    <string name="sensor_pose_6dof">Pose 6DDL</string>
+    <string name="sensor_stationary_detect">Détection d\'immobilité</string>
+    <string name="sensor_motion_detect">Détection de mouvement</string>
+    <string name="sensor_hinge_angle">Angle de charnière</string>
+    <string name="sensor_type_generic">Type %1$d</string>
+
+    <!-- Accessibilité -->
+    <string name="accessibility_title">Accessibilité</string>
+    <string name="a11y_screen_reader">Lecteur d\'écran</string>
+    <string name="a11y_text_size">Taille du texte</string>
+    <string name="a11y_bold_text">Texte en gras</string>
+    <string name="a11y_high_contrast">Contraste élevé</string>
+    <string name="a11y_color_inversion">Inversion couleurs</string>
+    <string name="a11y_color_correction">Correction couleurs</string>
+    <string name="a11y_magnification">Agrandissement</string>
+    <string name="a11y_interaction_footer">L\'équivalent Android de « Réduire les animations » est l\'échelle d\'animation des options pour les développeurs : 0× signifie que les animations sont coupées pour tout le système.</string>
+    <string name="a11y_touch_exploration">Exploration tactile</string>
+    <string name="a11y_animation_scale">Échelle d\'animation</string>
+    <string name="a11y_services">Services actifs</string>
+    <string name="a11y_dark_theme">Thème sombre</string>
+    <string name="a11y_display_size">Taille d\'affichage</string>
+    <string name="font_scale_small">(Petit)</string>
+    <string name="font_scale_default">(Par défaut)</string>
+    <string name="font_scale_large">(Grand)</string>
+    <string name="font_scale_larger">(Plus grand)</string>
+    <string name="font_scale_largest">(Très grand)</string>
+    <string name="animation_off">Coupées (animations réduites)</string>
+
+    <!-- Encyclopédie -->
+    <string name="encyclopedia_title">Encyclopédie</string>
+    <string name="enc_search">Rechercher une puce</string>
+    <string name="enc_your_chip">Votre puce</string>
+    <string name="enc_unknown_footer">Android désigne le SoC de cet appareil par « %1$s », qui ne figure pas encore au catalogue : cpuY affiche donc le code brut plutôt que de deviner.</string>
+    <string name="enc_no_match">Aucune puce ne correspond à « %1$s ».</string>
+    <string name="enc_vendor_count">%1$s (%2$d)</string>
+    <string name="enc_row_subtitle">%1$d · %2$s</string>
+    <string name="badge_this_device">Cet appareil</string>
+
+    <!-- Détail de la puce -->
+    <string name="soc_vendor">Fondeur</string>
+    <string name="soc_released">Sortie</string>
+    <string name="soc_process">Gravure</string>
+    <string name="soc_cores">Cœurs</string>
+    <string name="soc_layout">Agencement</string>
+    <string name="section_in_this_device">Dans cet appareil</string>
+    <string name="soc_device_footer">Relevés en direct de la puce que vous avez en main. Des fréquences inférieures aux valeurs de référence sont normales : chaque téléphone règle le même silicium différemment.</string>
+    <string name="soc_cores_online">Cœurs actifs</string>
+    <string name="soc_peak_clock">Fréquence relevée max</string>
+    <string name="soc_identifiers_footer">Les codes qu\'Android peut renvoyer pour cette puce dans Build.SOC_MODEL ou Build.HARDWARE. cpuY les teste tous.</string>
+    <string name="soc_code">Code</string>
+    <string name="soc_subtitle_current">%1$s · dans cet appareil</string>
+    <string name="soc_subtitle">%1$s · %2$d</string>
+
+    <!-- Réglages de la notification d\'état -->
+    <string name="status_title">Notification d\'état</string>
+    <string name="status_footer">iOS peut poser une activité en direct sur l\'écran de verrouillage et la laisser disparaître d\'elle-même. L\'équivalent Android est une notification persistante adossée à un service de premier plan : elle reste affichée jusqu\'à ce que vous la coupiez, et les conditions ci-dessous décident de ce qu\'elle met en avant et de ce qui a le droit de faire du bruit.</string>
+    <string name="status_show">Afficher la notification d\'état</string>
+    <string name="status_conditions_footer">Quand plusieurs conditions sont vraies en même temps, la notification met la plus urgente en avant et liste les autres en dessous.</string>
+    <string name="status_keep_pinned">Toujours afficher</string>
+    <string name="status_charging">En charge</string>
+    <string name="status_low_battery">Batterie faible</string>
+    <string name="status_alert_below">Alerter en dessous de</string>
+    <string name="status_thermal">Alerte thermique</string>
+    <string name="status_battery_saver">Économiseur</string>
+    <string name="status_sound_footer">Seuls un état thermique critique et une batterie sous 10 %% font du bruit, et chacun une seule fois tant que la condition dure. Tout le reste est silencieux.</string>
+    <string name="action_decrease">Diminuer</string>
+    <string name="action_increase">Augmenter</string>
+
+    <!-- Notification persistante -->
+    <string name="notif_channel_status_name">État de l\'appareil</string>
+    <string name="notif_channel_status_desc">Le relevé permanent de batterie, mémoire et état thermique.</string>
+    <string name="notif_channel_alerts_name">Alertes de l\'appareil</string>
+    <string name="notif_channel_alerts_desc">Alertes ponctuelles pour batterie et état thermique critiques.</string>
+    <string name="notif_stop">Arrêter</string>
+    <string name="notif_title">%1$s · %2$s</string>
+    <string name="notif_ram">RAM %1$s sur %2$s</string>
+    <string name="reason_charging">En charge</string>
+    <string name="reason_low_battery">Batterie faible</string>
+    <string name="reason_running_hot">Surchauffe</string>
+    <string name="reason_battery_saver">Économiseur de batterie</string>
+    <string name="alert_thermal">%1$s a atteint l\'état thermique « %2$s ».</string>
+    <string name="alert_low_battery">La batterie est descendue à %1$d %%.</string>
+
+    <!-- Historique -->
+    <string name="history_title">Historique</string>
+    <string name="history_range_1h">1 heure</string>
+    <string name="history_range_6h">6 heures</string>
+    <string name="history_range_24h">24 heures</string>
+    <string name="history_empty_title">Rien d\'enregistré pour l\'instant</string>
+    <string name="history_empty_body">cpuY prend un relevé par minute tant qu\'il est ouvert. Laissez cet écran quelques minutes et les courbes se remplissent. Activez la notification d\'état et l\'enregistrement continue aussi en arrière-plan.</string>
+    <string name="history_filling">Enregistrement en cours — les courbes se remplissent au fil du temps.</string>
+    <string name="history_battery">Niveau de batterie</string>
+    <string name="history_temperature">Température de la batterie</string>
+    <string name="history_memory">Mémoire utilisée</string>
+    <string name="history_clock">Fréquence CPU max</string>
+    <string name="history_charging_footnote">Les bandes colorées correspondent aux périodes de charge.</string>
+    <string name="history_span">Couvert</string>
+    <string name="history_samples">Relevés</string>
+    <string name="history_drain">Vitesse de décharge</string>
+    <string name="history_drain_value">%1$s %%/h</string>
+    <string name="history_time_left">Autonomie estimée</string>
+    <string name="history_peak_temp">Température max</string>
+    <string name="history_peak_memory">Mémoire max</string>
+    <string name="history_peak_clock">Fréquence max</string>
+    <string name="history_hottest">Pic thermique</string>
+    <string name="history_clear">Effacer l\'historique</string>
+    <string name="history_footer">L\'historique reste sur cet appareil, dans le stockage privé de cpuY. Il n\'est jamais envoyé nulle part, et l\'effacer ou désinstaller l\'application le supprime. Une journée de relevés est conservée ; les plus anciens sont écrasés.</string>
+    <string name="history_no_discharge">Trop peu de décharge</string>
+
+    <!-- À propos -->
+    <string name="about_title">À propos</string>
+    <string name="about_tagline">Infos appareil pour Android</string>
+    <string name="about_version_build">Version %1$s (%2$d)</string>
+    <string name="about_body">cpuY offre une vue claire et immédiate de votre appareil — de la puce exacte qu\'il embarque aux relevés en direct de mémoire, stockage, batterie, réseau et écran. Voici l\'édition Android de l\'application iOS, reconstruite nativement en Compose et réglée pour rester légère, même sur du matériel modeste.</string>
+    <string name="about_included">Ce qui est inclus</string>
+    <string name="feature_device_info">Infos appareil et identification du SoC</string>
+    <string name="feature_battery">Niveau, santé et température de la batterie</string>
+    <string name="feature_storage">Utilisation du stockage</string>
+    <string name="feature_performance">Performances CPU, GPU et mémoire</string>
+    <string name="feature_network">État du réseau</string>
+    <string name="feature_display">Détails de l\'écran</string>
+    <string name="feature_security">Sécurité et état du root</string>
+    <string name="feature_sensors">Relevés de capteurs en direct</string>
+    <string name="feature_accessibility">Réglages d\'accessibilité</string>
+    <string name="feature_encyclopedia">Encyclopédie du matériel</string>
+    <string name="feature_history">Historique batterie et thermique</string>
+    <string name="about_version">Version</string>
+    <string name="about_build">Build</string>
+    <string name="about_app_id">ID de l\'application</string>
+    <string name="about_min_android">Android minimum</string>
+    <string name="about_min_android_value">7.1 (API 25)</string>
+    <string name="about_footer">Les noms de puces sont tenus à jour à la main et ne couvrent pas forcément le silicium le plus récent. Ce que cpuY ne reconnaît pas est affiché sous sa référence brute plutôt que deviné.</string>
+    <string name="about_copyright">© %1$s cpuY team. Tous droits réservés.</string>
+
+    <!-- Rapport d\'appareil -->
+    <string name="report_subject">Rapport d\'appareil cpuY</string>
+    <string name="report_chooser">Partager le rapport d\'appareil</string>
+    <string name="report_heading">Rapport d\'appareil cpuY</string>
+    <string name="report_device">Appareil</string>
+    <string name="report_model">Modèle</string>
+    <string name="report_android">Android</string>
+    <string name="report_security_patch">Correctif de sécurité</string>
+    <string name="report_soc">SoC</string>
+    <string name="report_cpu">CPU</string>
+    <string name="report_gpu">GPU</string>
+    <string name="report_ram">RAM</string>
+    <string name="report_storage">Stockage</string>
+    <string name="report_used_of">%1$s utilisés sur %2$s</string>
+    <string name="report_battery">Batterie</string>
+    <string name="report_battery_temp">Température batterie</string>
+    <string name="report_thermal">État thermique</string>
+    <string name="report_region">Région</string>
+    <string name="report_language">Langue</string>
+    <string name="report_uptime">Temps d\'activité</string>
+    <string name="report_footer">Généré par cpuY</string>
+
+    <!-- Root facultatif -->
+    <string name="root_title">Accès root</string>
+    <string name="more_root">Accès root</string>
+    <string name="more_root_subtitle">Désactivé. Débloque ce qu\'Android masque</string>
+    <string name="more_root_subtitle_on">Activé — %1$s</string>
+    <string name="root_enable">Utiliser le root</string>
+    <string name="root_intro_footer">Le root est désactivé, et cpuY ne demandera rien à votre gestionnaire de root tant que vous ne l\'aurez pas activé. Une fois activé, il débloque les relevés qu\'Android interdit aux applications ordinaires : la santé réelle et le nombre de cycles de votre batterie, les fréquences et l\'utilisation par cœur en direct, tous les capteurs thermiques, les chiffres de la ZRAM et les systèmes de fichiers montés.</string>
+    <string name="root_promise_footer">cpuY se contente de lire. Il exécute cat, ls et getenforce — il n\'écrit jamais, ne remonte jamais rien, ne modifie aucun module et ne lit jamais les données d\'une autre application. Rien de ce qu\'il lit ne quitte votre appareil : cpuY n\'a pas la permission Internet, il ne pourrait donc rien envoyer même s\'il essayait.</string>
+    <string name="root_status">État</string>
+    <string name="root_status_disabled">Désactivé</string>
+    <string name="root_status_checking">Demande au gestionnaire de root…</string>
+    <string name="root_status_not_rooted">Cet appareil n\'est pas rooté</string>
+    <string name="root_status_denied">Refusé par %1$s</string>
+    <string name="root_status_granted">Accordé</string>
+    <string name="root_provider">Gestionnaire</string>
+    <string name="root_provider_magisk">Magisk</string>
+    <string name="root_provider_kernelsu">KernelSU</string>
+    <string name="root_provider_apatch">APatch</string>
+    <string name="root_provider_other">su inconnu</string>
+    <string name="root_provider_none">Aucun</string>
+    <string name="root_version">Version</string>
+    <string name="root_not_rooted_footer">Aucun binaire su ni gestionnaire de root n\'a été trouvé : il n\'y a donc rien à accorder. Tout le reste de cpuY fonctionne exactement comme avant.</string>
+    <string name="root_denied_footer">Votre gestionnaire de root a refusé cpuY. Ouvrez-le, trouvez cpuY dans sa liste et autorisez-le, puis réactivez cette option.</string>
+    <string name="section_modules">Modules (%1$d)</string>
+    <string name="root_module_enabled">Activé</string>
+    <string name="root_module_disabled">Désactivé</string>
+    <string name="root_badge">root</string>
+    <string name="section_zram">ZRAM</string>
+    <string name="zram_algorithm">Algorithme</string>
+    <string name="zram_disk_size">Taille du disque</string>
+    <string name="zram_compressed">Compressé à</string>
+    <string name="zram_ratio">Taux de compression</string>
+    <string name="zram_saved">RAM économisée</string>
+    <string name="root_real_health">Capacité réelle restante</string>
+    <string name="root_charge_full">Capacité à pleine charge</string>
+    <string name="root_design_capacity">Capacité d\'origine</string>
+    <string name="root_cycle_count">Nombre de cycles</string>
+    <string name="root_ocv">Tension à vide</string>
+    <string name="root_battery_footer">La capacité à pleine charge est lue directement depuis le contrôleur de batterie : elle est mesurée, et non extrapolée. Lorsque le contrôleur n\'indique pas aussi de capacité d\'origine, le pourcentage compare la capacité mesurée à la valeur inscrite dans la ROM par le constructeur.</string>
+    <string name="section_mounts">Systèmes de fichiers montés (%1$d)</string>
+    <string name="root_read_only">lecture seule</string>
+    <string name="root_governor">Gouverneur</string>
+    <string name="root_governors_available">Gouverneurs disponibles</string>
+    <string name="root_gpu_clock">Fréquence GPU</string>
+    <string name="root_core_detail">%1$s · %2$s</string>
+    <string name="root_selinux_live">SELinux (en direct)</string>
+    <string name="root_panel">Dalle</string>
+    <string name="unit_mhz">%1$d MHz</string>
+
+    <!-- Détails matériels portés -->
+    <string name="section_capacity">Capacité</string>
+    <string name="disp_mode">Mode</string>
+    <string name="disp_wide_gamut">Gamut étendu</string>
+    <string name="section_cpu_features">Jeux d\'instructions</string>
+    <string name="cpu_features">Extensions</string>
+    <string name="cpu_features_footer">Les extensions que ces cœurs déclarent dans /proc/cpuinfo. aes et sha2 signifient que la cryptographie est câblée ; asimddp et sve comptent pour l\'apprentissage automatique sur l\'appareil.</string>
+    <string name="info_vendor_patch">Correctif de sécurité fournisseur</string>
+    <string name="info_treble">Project Treble</string>
+    <string name="info_ab_update">Mises à jour transparentes (A/B)</string>
+    <string name="info_dynamic_partitions">Partitions dynamiques</string>
+    <string name="platform_footer">L\'image fournisseur possède sa propre date de correctif de sécurité, distincte de celle de la plateforme ci-dessus. Quand la date fournisseur est en retard, une partie de la pile bas niveau est plus ancienne que ne le laisse penser la version d\'Android.</string>
+    <string name="section_memory_detail">Détail de la mémoire</string>
+    <string name="memory_detail_footer">Directement issu de /proc/meminfo. « Cached » et « Buffers » sont de la mémoire que le noyau rend dès que quelque chose en a besoin : un appareil qui paraît saturé ici ne l\'est généralement pas.</string>
+    <string name="section_thermal_zones">Capteurs thermiques</string>
+    <string name="thermal_zones_footer">Chaque capteur exposé par le noyau, avec son nom. Certaines ROM constructeur bloquent ces fichiers : rien n\'apparaît alors ici, mais l\'état thermique global ci-dessus continue de fonctionner.</string>
+    <string name="battery_design_capacity">Capacité d\'origine</string>
+    <string name="battery_estimated_capacity">Capacité estimée</string>
+    <string name="battery_health_percent">Capacité restante</string>
+    <string name="battery_time_to_full">Temps avant charge complète</string>
+    <string name="battery_capacity_footer">La capacité estimée est extrapolée à partir du compteur de charge : elle n\'a de sens qu\'à un niveau de charge correct et varie de quelques pour cent d\'un relevé à l\'autre. La capacité d\'origine provient des valeurs inscrites dans la ROM par le constructeur.</string>
+    <string name="storage_marketed">Capacité annoncée</string>
+    <string name="storage_marketed_footer">La capacité annoncée est celle inscrite sur la boîte. La capacité utilisable est ce qu\'il reste après l\'image système, la partition de récupération, et l\'écart entre le Go décimal du constructeur et le Gio binaire compté par le système.</string>
+    <string name="section_volumes">Volumes</string>
+    <string name="storage_removable">Amovible</string>
+
+    <!-- Multimédia et DRM -->
+    <string name="media_title">Multimédia</string>
+    <string name="more_media">Multimédia et DRM</string>
+    <string name="more_media_subtitle">Codecs, et pourquoi le streaming reste en SD</string>
+    <string name="section_drm">DRM</string>
+    <string name="media_widevine">Niveau Widevine</string>
+    <string name="media_widevine_footer">Widevine est le DRM utilisé par tous les grands services de streaming. Le niveau L1 déchiffre la vidéo protégée dans l\'enclave sécurisée de la puce et débloque la HD et la 4K ; le niveau L3 est purement logiciel, ce qui explique que certains téléphones restent bloqués en SD sur Netflix ou Prime Video, quel que soit l\'abonnement. Les réglages d\'Android n\'affichent jamais cette information.</string>
+    <string name="section_decoders">Décodeurs (%1$d)</string>
+    <string name="section_encoders">Encodeurs (%1$d)</string>
+    <string name="media_hardware">Matériel</string>
+    <string name="media_software">Logiciel</string>
+
+    <!-- Détection du canal de distribution -->
+    <string name="channel_stable">Stable</string>
+    <string name="channel_beta">Bêta</string>
+    <string name="channel_preview">Version préliminaire</string>
+    <string name="channel_engineering">Build d\'ingénierie</string>
+    <string name="channel_unofficial">Non officielle / personnalisée</string>
+    <string name="channel_unknown">Inconnu</string>
+    <string name="channel_summary_stable">Aucun marqueur de pré-version trouvé. Cela ressemble à une build stable publique — mais un verdict « Stable » signifie qu\'aucun marqueur n\'a été trouvé, pas qu\'il n\'en existe aucun.</string>
+    <string name="channel_summary_beta">Des marqueurs de pré-version ont été trouvés. Cela ressemble à une build bêta.</string>
+    <string name="channel_summary_preview">La plateforme se déclare elle-même comme une version préliminaire.</string>
+    <string name="channel_summary_engineering">Compilée comme image de débogage / d\'ingénierie — ce n\'est pas une version grand public.</string>
+    <string name="channel_summary_unofficial">Des propriétés de ROM personnalisée sont présentes.</string>
+    <string name="channel_summary_unknown">Impossible de lire la table des propriétés.</string>
+    <string name="channel_summary_hint">Détecté par une règle générique : à prendre comme un indice plutôt que comme une conclusion.</string>
+    <string name="beta_ev_codename">Le nom de code n\'est pas REL : il s\'agit donc d\'une build de plateforme préliminaire</string>
+    <string name="beta_ev_preview_sdk">Niveau de SDK préliminaire non nul — image Android de préversion ou bêta</string>
+    <string name="beta_ev_debug_variant">Variante de build de débogage — les versions grand public sont en « user »</string>
+    <string name="beta_ev_not_release_keys">Non signée avec des clés de production</string>
+    <string name="beta_ev_custom_rom">Propriété de ROM personnalisée présente</string>
+    <string name="beta_ev_xiaomi_dev">« .DEV » signale une ROM Xiaomi développeur ou bêta</string>
+    <string name="beta_ev_xiaomi_alpha">Le suffixe « _alpha » / « _beta » signale une build Xiaomi bêta fermée ou publique</string>
+    <string name="beta_ev_samsung_pda">Le « Z » dans le suffixe du firmware signale une bêta One UI (heuristique)</string>
+    <string name="beta_ev_oplus">Marqueur Oplus Open Beta dans la version OTA</string>
+    <string name="beta_ev_nothing">Marqueur de pré-version dans la chaîne de build Nothing OS</string>
+    <string name="beta_ev_vivo">Marqueur de pré-version dans la version Funtouch/OriginOS</string>
+    <string name="beta_ev_honor">Marqueur de pré-version dans la version EMUI/MagicOS</string>
+    <string name="beta_ev_motorola">Marqueur Motorola soak-test / bêta</string>
+    <string name="beta_ev_vendor_version">Marqueur de pré-version dans la chaîne de version du constructeur</string>
+    <string name="beta_ev_generic_scan">Mot-clé de pré-version trouvé par balayage générique</string>
+    <string name="sec_release_channel">Canal de distribution</string>
+    <string name="sec_os_build">Surcouche</string>
+    <string name="section_release">Canal de build</string>
+
+    <!-- Intégrité du bootloader -->
+    <string name="boot_verdict_locked">Verrouillé</string>
+    <string name="boot_verdict_unlocked">Déverrouillé</string>
+    <string name="boot_verdict_spoofed">Falsifié — se déclare verrouillé</string>
+    <string name="boot_verdict_inconsistent">Incohérent</string>
+    <string name="boot_verdict_unknown">Inconnu</string>
+    <string name="boot_summary_locked">Tous les signaux concordent : le bootloader est verrouillé et le démarrage vérifié est appliqué.</string>
+    <string name="boot_summary_unlocked">Le bootloader est déverrouillé. L\'appareil l\'annonce honnêtement — rien ne le dissimule.</string>
+    <string name="boot_summary_spoofed">Cet appareil annonce un bootloader verrouillé, mais d\'autres signaux le contredisent. L\'état de verrouillage est falsifié, probablement par un module qui masque les modifications aux applications bancaires et de DRM.</string>
+    <string name="boot_summary_inconsistent">Cet appareil annonce un bootloader verrouillé, mais certains signaux divergent. Il a peut-être été déverrouillé puis reverrouillé, ou l\'état est partiellement masqué.</string>
+    <string name="boot_summary_unknown">Cet appareil n\'expose pas assez de propriétés de démarrage pour trancher.</string>
+    <string name="boot_ev_vbs_green">Le démarrage vérifié annonce une chaîne de démarrage verrouillée et signée par le constructeur</string>
+    <string name="boot_ev_vbs_yellow">Démarré avec une clé de signature fournie par l\'utilisateur</string>
+    <string name="boot_ev_vbs_orange">Le bootloader est déverrouillé ; le démarrage vérifié n\'est pas appliqué</string>
+    <string name="boot_ev_vbs_red">Échec de la vérification</string>
+    <string name="boot_ev_vbs_unknown">État de démarrage vérifié non reconnu</string>
+    <string name="boot_ev_vbmeta">État de l\'appareil enregistré dans vbmeta</string>
+    <string name="boot_ev_flash_locked">Le flashage est verrouillé</string>
+    <string name="boot_ev_flash_unlocked">Le flashage est déverrouillé</string>
+    <string name="boot_ev_verity_enforcing">dm-verity applique l\'intégrité des partitions</string>
+    <string name="boot_ev_verity_off">dm-verity n\'est pas appliqué — les partitions système peuvent être modifiées</string>
+    <string name="boot_ev_oem_unlock_on">Le déverrouillage OEM est activé dans les options développeur</string>
+    <string name="boot_ev_oem_unlock_off">Le déverrouillage OEM est désactivé</string>
+    <string name="boot_ev_warranty_blown">Le fusible de garantie du constructeur est grillé — l\'appareil a été déverrouillé au moins une fois</string>
+    <string name="boot_ev_warranty_intact">Fusible de garantie intact</string>
+    <string name="boot_contra_root">Un bootloader verrouillé ne peut pas démarrer une image modifiée, or le root est actif en ce moment même. L\'état annoncé ne peut pas être vrai.</string>
+    <string name="boot_contra_vbs_vbmeta">Le démarrage vérifié se dit verrouillé alors que vbmeta enregistre l\'appareil comme déverrouillé</string>
+    <string name="boot_contra_vbs_flash">Le démarrage vérifié se dit verrouillé alors que l\'indicateur de flashage dit déverrouillé</string>
+    <string name="boot_contra_verity">Se déclare verrouillé, mais dm-verity n\'est pas appliqué — un appareil verrouillé ne démarrerait pas avec verity désactivé</string>
+    <string name="boot_contra_oem_unlock">Se déclare verrouillé alors que le déverrouillage OEM est activé — possible, mais inhabituel sur un appareil réellement verrouillé</string>
+    <string name="boot_contra_warranty">Le fusible de garantie du constructeur est grillé : cet appareil a déjà été déverrouillé</string>
+    <string name="boot_contra_debuggable">Une build déboguable qui prétend avoir une chaîne de démarrage verrouillée et vérifiée</string>
+    <string name="boot_contra_secure">Une build non sécurisée qui prétend avoir une chaîne de démarrage verrouillée et vérifiée</string>
+    <string name="confidence_high">Confiance élevée</string>
+    <string name="confidence_medium">Confiance moyenne</string>
+    <string name="confidence_low">Confiance faible</string>
+    <string name="sec_bootloader_integrity">État de verrouillage</string>
+    <string name="sec_confidence">Confiance</string>
+    <string name="sec_evidence">Indices</string>
+
+    <!-- Compteurs. En français, 0 et 1 prennent le singulier. -->
+    <plurals name="sensors_count">
+        <item quantity="one">%1$d capteur déclaré par cet appareil.</item>
+        <item quantity="other">%1$d capteurs déclarés par cet appareil.</item>
+    </plurals>
+    <plurals name="history_samples_value">
+        <item quantity="one">%1$d relevé</item>
+        <item quantity="other">%1$d relevés</item>
+    </plurals>
+    <plurals name="enc_footer">
+        <item quantity="one">%1$d puce, tenue à jour à la main et revue pour la génération 2024. Les fréquences indiquées sont les valeurs de référence : un téléphone donné peut brider sa puce plus bas pour des raisons thermiques.</item>
+        <item quantity="other">%1$d puces, tenues à jour à la main et revues pour la génération 2024. Les fréquences indiquées sont les valeurs de référence : un téléphone donné peut brider sa puce plus bas pour des raisons thermiques.</item>
+    </plurals>
+    <plurals name="a11y_services_value">
+        <item quantity="one">%1$d actif</item>
+        <item quantity="other">%1$d actifs</item>
+    </plurals>
+    <plurals name="perf_chip_subtitle">
+        <item quantity="one">%2$s · %1$d cœur</item>
+        <item quantity="other">%2$s · %1$d cœurs</item>
+    </plurals>
+    <plurals name="report_cpu_value">
+        <item quantity="one">%1$d cœur — %2$s</item>
+        <item quantity="other">%1$d cœurs — %2$s</item>
+    </plurals>
+</resources>

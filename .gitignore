@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Signing — never commit the upload key or its password
+keystore.properties
+*.jks
+*.keystore
