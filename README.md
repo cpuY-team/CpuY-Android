@@ -1,5 +1,5 @@
 
- # WARNING this README.md isnt accurate so please dont read it unless you really want to also enroll for the *official* cpuY release on the playstore here : https://cpuy-test.ct.ws/
+ # enroll for the *official* cpuY release on the playstore here : https://cpuy-test.ct.ws/
 
 
 # cpuY for Android
