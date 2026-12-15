@@ -1,3 +1,7 @@
+
+ # WARNING this README.md isnt accurate so please dont read it unless you really want to also enroll for the *official* cpuY release on the playstore here : https://cpuy-test.ct.ws/
+
+
 # cpuY for Android
 
 cpuY displays hardware and software information about your Android device, inspired by cpuY iOS (as the design is the same).
