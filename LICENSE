@@ -1,5 +1,5 @@
 cpuY License
-Version 1.0
+Version 1.1
 Copyright (c) 2026 cpuY team
 
 1. Scope
@@ -9,13 +9,19 @@ under this License, including copies and modified forms of that software.
 "Covered Application" means an application that incorporates Covered Code,
 including as an integrated component.
 
+"Covered Materials" means Covered Code and any associated documentation, assets, configuration files, and other materials expressly made available under this License.
+
+"AI System" means any artificial intelligence or machine learning system, including generative AI, large language models, AI coding assistants, autonomous agents, and systems using equivalent technologies, regardless of whether they operate locally, remotely, or through a third-party service.
+
+"AI Provider" means any individual, company, organization, or other entity that develops, trains, operates, distributes, or provides access to an AI System.
+
 2. Permission
 
 cpuY team grants you a worldwide, non-exclusive, royalty-free copyright
 license to use, copy, study, and modify the Covered Code for the duration
 of its copyright. You may share the Covered Code and distribute Covered
 Applications in source or compiled form, provided you meet the conditions
-below.
+below, including the restrictions set out in Sections 7 and 8.
 
 3. Attribution
 
@@ -69,7 +75,74 @@ continue under the terms on which those releases were made available.
 Rights under applicable law and separate third-party licenses also
 continue to apply.
 
-7. Termination and warranty
+7. Artificial intelligence restrictions
+
+7.1. General prohibition
+
+Except where expressly authorized under Section 7.4 or permitted by mandatory applicable law, no permission is granted under this License to use Covered Materials in connection with any AI System.
+
+This restriction applies to individuals, companies, organizations, AI Providers, their employees, contractors, subsidiaries, and other entities acting on their behalf.
+
+7.2. Prohibited activities
+
+Prohibited activities include, but are not limited to:
+
+- Training, pre-training, fine-tuning, retraining, testing, benchmarking, evaluating, or distilling AI Systems using Covered Materials.
+- Collecting, scraping, harvesting, indexing, extracting, or storing Covered Materials for AI-related purposes.
+- Including Covered Materials in datasets, vector databases, embedding collections, knowledge bases, or retrieval-augmented generation systems.
+- Submitting Covered Materials to an AI System through prompts, attachments, APIs, automated agents, or other means.
+- Using AI Systems to analyze, explain, review, translate, modify, debug, refactor, document, or generate derivatives of Covered Materials.
+- Reproducing, reconstructing, transforming, or distributing protected portions of Covered Materials through AI-generated outputs.
+- Using Covered Materials to develop, improve, or maintain AI products or services.
+- Supplying Covered Materials to third parties for any prohibited AI-related purpose.
+
+These restrictions apply regardless of whether the activity is commercial, non-commercial, educational, experimental, public, private, or conducted using locally hosted AI Systems.
+
+7.3. Indirect use and circumvention
+
+The restrictions in this Section apply to both direct and indirect use.
+
+No person or entity may rely on the permissions granted by this License to circumvent these restrictions through intermediaries, contractors, third-party datasets, mirrors, forks, archives, automated services, or affiliated organizations.
+
+Public accessibility of Covered Materials does not constitute consent to their use for artificial intelligence purposes.
+
+7.4. Explicit authorization
+
+An exception to these restrictions may be granted through prior express written authorization from a member of cpuY team who is authorized to grant such permission on behalf of the relevant rights holders.
+
+Authorization must identify the authorized person or organization, the AI System or service concerned, the permitted purpose, and the scope of permitted use.
+
+Such authorization:
+
+- Applies only to the explicitly authorized activities.
+- Does not constitute a general exemption from this License.
+- May not be transferred or sublicensed without further written authorization.
+- May be revoked for future use, subject to applicable law and the terms of the authorization.
+- Does not authorize AI training, dataset inclusion, model improvement, unrelated processing, redistribution, or retention beyond the authorized purpose unless expressly stated.
+
+Authorization granted to a person to use an AI System does not automatically grant the corresponding AI Provider permission to use Covered Materials for its own purposes.
+
+In the absence of express written authorization, the restrictions in this Section remain applicable.
+
+7.5. Conventional software tools
+
+This Section does not prohibit the use of conventional software development tools that do not process Covered Materials through an AI System, including compilers, interpreters, build systems, formatters, conventional static analysis tools, and traditional search utilities.
+
+8. Text and data mining rights reservation
+
+To the fullest extent permitted by applicable law, cpuY team expressly reserves all rights in relation to text and data mining of Covered Materials.
+
+This reservation is made pursuant to Article 4(3) of Directive (EU) 2019/790, Article L122-5-3 of the French Intellectual Property Code, and any equivalent provisions under applicable law.
+
+No permission is granted for reproductions or extractions of Covered Materials for text and data mining purposes without prior express written authorization as described in Section 7.4.
+
+This reservation applies to automated collection and analysis for artificial intelligence development, training, evaluation, and operation, as well as other text and data mining purposes.
+
+The absence of technical access restrictions or automated blocking mechanisms does not constitute authorization.
+
+Nothing in this License is intended to restrict rights or exceptions that cannot lawfully be excluded or waived.
+
+9. Termination and warranty
 
 Your permissions under this License end if you fail to comply with its
 conditions. Recipients who received copies from you retain their
